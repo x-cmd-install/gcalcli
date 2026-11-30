@@ -36,22 +36,22 @@ Total: **7,864** lines of code across **35** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,790 · **Forks**: 341 · **Open issues**: 620 · **Contributors**: 56
+- **Stars**: 3,790 · **Forks**: 341 · **Open issues**: 621 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 176 · **Open PRs**: 16 · **Closed issues**: 459 · **Open issues**: 161 · **Commits**: 616
+- **Releases**: 4 · **Merged PRs**: 176 · **Open PRs**: 16 · **Closed issues**: 459 · **Open issues**: 162 · **Commits**: 616
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 3 | 1 | 1 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 4 | 1 | 5 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 4 | 1 | 5 | 0 |
-| last180d | 2026-06-02 | 0 | 0 | 4 | 1 | 6 | 0 |
-| 360d | 2025-12-04 | 0 | 0 | 13 | 1 | 14 | 0 |
-| last720d | 2024-12-09 | 0 | 5 | 13 | 12 | 30 | 6 |
+| 30d | 2026-10-31 | 0 | 0 | 3 | 1 | 2 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 4 | 1 | 6 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 4 | 1 | 6 | 0 |
+| last180d | 2026-06-03 | 0 | 0 | 4 | 1 | 7 | 0 |
+| 360d | 2025-12-05 | 0 | 0 | 13 | 1 | 15 | 0 |
+| last720d | 2024-12-10 | 0 | 5 | 13 | 12 | 31 | 6 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for gcalcli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:10:06Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:14:56Z._
