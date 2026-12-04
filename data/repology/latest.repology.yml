@@ -1,3 +1,14 @@
+- repo: nix_stable_25_11
+  srcname: gcalcli
+  visiblename: gcalcli
+  version: 4.5.1
+  origversion: null
+  status: newest
+  summary: CLI for Google Calendar
+  maintainers:
+    - nocoolnametom@gmail.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: gcalcli
   binname: gcalcli
@@ -210,7 +221,7 @@
     - nocoolnametom@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_25_11
+- repo: nix_stable_26_05
   srcname: gcalcli
   visiblename: gcalcli
   version: 4.5.1
@@ -221,7 +232,7 @@
     - nocoolnametom@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: gcalcli
   visiblename: gcalcli
   version: 4.5.1
