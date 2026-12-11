@@ -46,28 +46,12 @@ Total: **7,864** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 4 | 1 | 6 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 4 | 1 | 6 | 0 |
-| last180d | 2026-06-13 | 0 | 0 | 4 | 1 | 6 | 0 |
-| 360d | 2025-12-15 | 0 | 0 | 13 | 1 | 15 | 0 |
-| last720d | 2024-12-20 | 0 | 5 | 13 | 12 | 30 | 6 |
-
-## Distribution status
-
-Reported by **46** distros on [repology.org](https://repology.org/project/gcalcli). **24** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.5.1` | ✅ latest |
-| Debian 14 | `4.5.1` | ✅ latest |
-| Debian 13 | `4.5.1` | ✅ latest |
-| Ubuntu 26.04 LTS | `4.5.1` | ✅ latest |
-| Ubuntu 24.04 LTS | `4.3.0` | ⚠️ outdated |
-| Homebrew | `4.5.1` | ✅ latest |
-| Nix unstable | `4.5.1` | ✅ latest |
-| Void | `4.3.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.3.0` | ⚠️ outdated |
+| 30d | 2026-11-11 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 4 | 1 | 6 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 4 | 1 | 6 | 0 |
+| last180d | 2026-06-14 | 0 | 0 | 4 | 1 | 6 | 0 |
+| 360d | 2025-12-16 | 0 | 0 | 13 | 1 | 15 | 0 |
+| last720d | 2024-12-21 | 0 | 5 | 13 | 12 | 30 | 6 |
 
 ## Improve this data
 
@@ -78,4 +62,4 @@ Install metadata for gcalcli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:17:41Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:17:21Z._
