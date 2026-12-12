@@ -24,6 +24,16 @@ Total: **7,864** lines of code across **35** files in the top 5 languages.
 | Ini | 35 | 0 | 6 | 1 |
 | Sh | 7 | 1 | 1 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.9 / 10**
+
+Lowest-scoring checks:
+
+- **Maintained** (4/10) — 0 commit(s) and 5 issue activity found in the last 90 days -- score normalized to 4
+- **Code-Review** (2/10) — Found 5/25 approved changesets -- score normalized to 2
+- **Packaging** (-1/10) — packaging workflow not detected
+
 ## Source
 
 - **Upstream**: <https://github.com/insanum/gcalcli>
@@ -46,12 +56,12 @@ Total: **7,864** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 4 | 1 | 6 | 0 |
-| 90d | 2026-09-12 | 0 | 0 | 4 | 1 | 6 | 0 |
-| last180d | 2026-06-14 | 0 | 0 | 4 | 1 | 6 | 0 |
-| 360d | 2025-12-16 | 0 | 0 | 13 | 1 | 15 | 0 |
-| last720d | 2024-12-21 | 0 | 5 | 13 | 12 | 30 | 6 |
+| 30d | 2026-11-12 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 4 | 1 | 5 | 0 |
+| 90d | 2026-09-13 | 0 | 0 | 4 | 1 | 6 | 0 |
+| last180d | 2026-06-15 | 0 | 0 | 4 | 1 | 6 | 0 |
+| 360d | 2025-12-17 | 0 | 0 | 13 | 1 | 15 | 0 |
+| last720d | 2024-12-22 | 0 | 5 | 13 | 12 | 30 | 6 |
 
 ## Improve this data
 
@@ -62,4 +72,4 @@ Install metadata for gcalcli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:17:21Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:41:39Z._
