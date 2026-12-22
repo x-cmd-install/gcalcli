@@ -1,61 +1,5 @@
-- repo: kali_rolling
-  subrepo: main
-  srcname: gcalcli
-  binnames:
-    - gcalcli
-  visiblename: gcalcli
-  version: 4.5.1
-  origversion: 4.5.1-1.1
-  status: newest
-  maintainers:
-    - debian@onerussian.com
-    - unit193@debian.org
-  categories:
-    - utils
-- repo: raspbian_stable
-  subrepo: main
-  srcname: gcalcli
-  binnames:
-    - gcalcli
-  visiblename: gcalcli
-  version: 4.5.1
-  origversion: 4.5.1-1
-  status: newest
-  maintainers:
-    - debian@onerussian.com
-    - unit193@debian.org
-  categories:
-    - utils
-- repo: raspbian_testing
-  subrepo: main
-  srcname: gcalcli
-  binnames:
-    - gcalcli
-  visiblename: gcalcli
-  version: 4.5.1
-  origversion: 4.5.1-1.1
-  status: newest
-  maintainers:
-    - debian@onerussian.com
-    - unit193@debian.org
-  categories:
-    - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: gcalcli
-  binnames:
-    - gcalcli
-  visiblename: gcalcli
-  version: 4.5.1
-  origversion: 4.5.1-1
-  status: newest
-  maintainers:
-    - debian@onerussian.com
-    - unit193@debian.org
-  categories:
-    - utils
-- repo: raspbian_oldstable
-  subrepo: main
+- repo: devuan_4_0
+  subrepo: chimaera/main
   srcname: gcalcli
   binnames:
     - gcalcli
@@ -68,32 +12,34 @@
     - unit193@debian.org
   categories:
     - utils
-- repo: rpmsphere
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: gcalcli
   binnames:
     - gcalcli
   visiblename: gcalcli
-  version: 4.0.0a4
-  origversion: 4.0.0a4-3.1
-  status: outdated
-  summary: Google Calendar Command Line Interface
-  licenses:
-    - MIT License
-  categories:
-    - Productivity/Office/Organizers
-- repo: ubuntu_14_04
-  subrepo: trusty/universe
-  srcname: gcalcli
-  binnames:
-    - gcalcli
-  visiblename: gcalcli
-  version: 2.4.2
-  origversion: 2.4.2-2
-  status: outdated
+  version: 4.5.1
+  origversion: 4.5.1-1.1
+  status: newest
   maintainers:
     - debian@onerussian.com
+    - unit193@debian.org
   categories:
-    - universe/utils
+    - utils
+- repo: parrot
+  subrepo: parrot/main
+  srcname: gcalcli
+  binnames:
+    - gcalcli
+  visiblename: gcalcli
+  version: 4.5.1
+  origversion: 4.5.1-1
+  status: newest
+  maintainers:
+    - debian@onerussian.com
+    - unit193@debian.org
+  categories:
+    - utils
 - repo: aur
   srcname: gcalcli
   binname: gcalcli
@@ -203,34 +149,6 @@
     - unit193@debian.org
   categories:
     - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: gcalcli
-  binnames:
-    - gcalcli
-  visiblename: gcalcli
-  version: 4.3.0
-  origversion: 4.3.0-1
-  status: outdated
-  maintainers:
-    - debian@onerussian.com
-    - unit193@debian.org
-  categories:
-    - utils
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: gcalcli
-  binnames:
-    - gcalcli
-  visiblename: gcalcli
-  version: 4.5.1
-  origversion: 4.5.1-1.1
-  status: newest
-  maintainers:
-    - debian@onerussian.com
-    - unit193@debian.org
-  categories:
-    - utils
 - repo: homebrew
   srcname: gcalcli
   visiblename: gcalcli
@@ -245,6 +163,20 @@
   origversion: null
   status: rolling
   summary: Easily access your Google Calendar(s) from a command-line
+- repo: kali_rolling
+  subrepo: main
+  srcname: gcalcli
+  binnames:
+    - gcalcli
+  visiblename: gcalcli
+  version: 4.5.1
+  origversion: 4.5.1-1.1
+  status: newest
+  maintainers:
+    - debian@onerussian.com
+    - unit193@debian.org
+  categories:
+    - utils
 - repo: macports
   srcname: office/gcalcli
   binname: gcalcli
@@ -367,7 +299,7 @@
     - gcalcli
   visiblename: gcalcli
   version: 4.3.0
-  origversion: 4.3.0+git14.3e616f7-1.5
+  origversion: 4.3.0+git14.3e616f7-1.6
   status: outdated
   summary: Google Calendar Command Line Interface
   licenses:
@@ -402,20 +334,6 @@
     - unit193@debian.org
   categories:
     - utils
-- repo: parrot
-  subrepo: parrot/main
-  srcname: gcalcli
-  binnames:
-    - gcalcli
-  visiblename: gcalcli
-  version: 4.5.1
-  origversion: 4.5.1-1
-  status: newest
-  maintainers:
-    - debian@onerussian.com
-    - unit193@debian.org
-  categories:
-    - utils
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: gcalcli
@@ -430,6 +348,88 @@
     - unit193@debian.org
   categories:
     - utils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: gcalcli
+  binnames:
+    - gcalcli
+  visiblename: gcalcli
+  version: 4.5.1
+  origversion: 4.5.1-1
+  status: newest
+  maintainers:
+    - debian@onerussian.com
+    - unit193@debian.org
+  categories:
+    - utils
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: gcalcli
+  binnames:
+    - gcalcli
+  visiblename: gcalcli
+  version: 4.3.0
+  origversion: 4.3.0-1
+  status: outdated
+  maintainers:
+    - debian@onerussian.com
+    - unit193@debian.org
+  categories:
+    - utils
+- repo: raspbian_stable
+  subrepo: main
+  srcname: gcalcli
+  binnames:
+    - gcalcli
+  visiblename: gcalcli
+  version: 4.5.1
+  origversion: 4.5.1-1
+  status: newest
+  maintainers:
+    - debian@onerussian.com
+    - unit193@debian.org
+  categories:
+    - utils
+- repo: raspbian_testing
+  subrepo: main
+  srcname: gcalcli
+  binnames:
+    - gcalcli
+  visiblename: gcalcli
+  version: 4.5.1
+  origversion: 4.5.1-1.1
+  status: newest
+  maintainers:
+    - debian@onerussian.com
+    - unit193@debian.org
+  categories:
+    - utils
+- repo: rpmsphere
+  srcname: gcalcli
+  binnames:
+    - gcalcli
+  visiblename: gcalcli
+  version: 4.0.0a4
+  origversion: 4.0.0a4-3.1
+  status: outdated
+  summary: Google Calendar Command Line Interface
+  licenses:
+    - MIT License
+  categories:
+    - Productivity/Office/Organizers
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: gcalcli
+  binnames:
+    - gcalcli
+  visiblename: gcalcli
+  version: 2.4.2
+  origversion: 2.4.2-2
+  status: outdated
+  maintainers:
+    - debian@onerussian.com
+  categories:
+    - universe/utils
 - repo: ubuntu_14_04_backports
   subrepo: trusty-backports/universe
   srcname: gcalcli
