@@ -46,7 +46,7 @@ x install gcalcli
 
 ## 流行度
 
-- **Star**: 3,792 · **Fork**: 342 · **开放 issue**: 621 · **贡献者**: 55
+- **Star**: 3,793 · **Fork**: 342 · **开放 issue**: 621 · **贡献者**: 55
 
 ## 累计统计
 
@@ -56,12 +56,28 @@ x install gcalcli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 4 | 1 | 3 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 5 | 1 | 6 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 5 | 1 | 6 | 0 |
-| 360d | 2025-12-29 | 0 | 0 | 14 | 1 | 15 | 0 |
-| last720d | 2025-01-03 | 0 | 5 | 14 | 12 | 30 | 6 |
+| 30d | 2026-11-25 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 4 | 1 | 3 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 5 | 1 | 6 | 0 |
+| last180d | 2026-06-28 | 0 | 0 | 5 | 1 | 6 | 0 |
+| 360d | 2025-12-30 | 0 | 0 | 14 | 1 | 15 | 0 |
+| last720d | 2025-01-04 | 0 | 5 | 14 | 12 | 30 | 6 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/gcalcli) 上共有 **48** 个发行版报告此项目。**25** 个 ✅ 已是最新上游版本，**20** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `4.5.1` | ✅ latest |
+| Debian 14 | `4.5.1` | ✅ latest |
+| Debian 13 | `4.5.1` | ✅ latest |
+| Ubuntu 26.04 LTS | `4.5.1` | ✅ latest |
+| Ubuntu 24.04 LTS | `4.3.0` | ⚠️ outdated |
+| Homebrew | `4.5.1` | ✅ latest |
+| Nix unstable | `4.5.1` | ✅ latest |
+| Void | `4.3.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.3.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -72,4 +88,4 @@ gcalcli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T05:53:02Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T05:43:55Z._
