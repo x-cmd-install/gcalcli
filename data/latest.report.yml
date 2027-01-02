@@ -7,7 +7,7 @@ about:
   latestVersion: "v4.5.1"
   latestRelease: "v4.5.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:32:56Z
+  collectedAt: 2027-01-02T05:52:19Z
 timeline:
   created: 2012-04-25
   lastCommit: 2025-10-25
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 3794
   watcher: 73
-  fork: 344
+  fork: 345
   release: 4
   contributor: 55
-  pullRequest: 264
+  pullRequest: 265
   issue: 622
 language:
   Python: 210652
@@ -28,63 +28,63 @@ language:
 totalBytes: 211633
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
-    openPR: 3
+    openPR: 4
     closedIssue: 0
     openIssue: 1
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
-    openPR: 6
+    openPR: 7
     closedIssue: 1
     openIssue: 3
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
-    openPR: 7
+    openPR: 8
     closedIssue: 1
     openIssue: 7
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
-    openPR: 7
+    openPR: 8
     closedIssue: 1
     openIssue: 7
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
-    openPR: 16
+    openPR: 17
     closedIssue: 1
     openIssue: 16
     commit: 0
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 5
-    openPR: 16
+    openPR: 17
     closedIssue: 12
     openIssue: 29
     commit: 6
 total:
   release: 4
   mergedPR: 176
-  openPR: 19
+  openPR: 20
   closedIssue: 459
   openIssue: 163
   commit: 616
 ---
 path: /home/runner/.x-repo/github.com/insanum/gcalcli
-collectedAt: 2027-01-01T06:32:57Z
+collectedAt: 2027-01-02T05:52:20Z
 loc:
   Python:
     code: 4626
